@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jagrati Jain | CS (AI) Student & Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Jagrati Jain, a first-year B.Tech CSE (AI) student at Newton School of Technology, Rishihood University.">
+  <meta name="theme-color" content="#faf8f5">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="header" id="header">
+    <div class="container nav">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">JJ</span>
+        <span>Jagrati Jain</span>
+      </a>
+
+      <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="navMenu" class="nav-menu" aria-label="Main">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#hackathons" class="nav-link">Hackathons</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#education" class="nav-link">Education</a>
+        <a href="#contact" class="nav-link nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== 1. HERO ========== -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <p class="pill"><span class="pulse"></span> First-Year B.Tech CSE (AI) · Newton School of Technology</p>
+          <h1>Hi, I'm <span class="gradient-text">Jagrati Jain</span>.</h1>
+          <p class="hero-role">I'm exploring <span id="typed" class="typed">Artificial Intelligence</span></p>
+          <p class="lead">
+            I'm a first-year Computer Science (AI) student at Newton School of Technology, Rishihood University.
+            I'm learning <strong>Python</strong> and the basics of computer science, and I like working out
+            solutions to practical problems with a team.
+          </p>
+          <div class="actions">
+            <a href="#projects" class="btn btn-primary">View Projects <span aria-hidden="true">→</span></a>
+            <a href="#contact" class="btn btn-ghost">Contact Me</a>
+          </div>
+          <dl class="stats">
+            <div><dt>Hackathons</dt><dd data-count="4">4</dd></div>
+            <div><dt>Year of B.Tech</dt><dd>1st</dd></div>
+            <div><dt>Core language</dt><dd>Python</dd></div>
+          </dl>
+        </div>
+
+        <div class="code-card glass reveal" aria-label="Profile summary written as Python code">
+          <div class="code-bar"><i></i><i></i><i></i><span>jagrati.py</span></div>
+<pre><code><span class="k">class</span> <span class="f">Student</span>:
+    name    = <span class="s">"Jagrati Jain"</span>
+    degree  = <span class="s">"B.Tech CSE (AI)"</span>
+    school  = <span class="s">"Newton School of Technology"</span>
+    focus   = [<span class="s">"Python"</span>, <span class="s">"AI / ML"</span>,
+               <span class="s">"Web Development"</span>]
+
+    <span class="k">def</span> <span class="f">goal</span>(self):
+        <span class="k">return</span> <span class="s">"Build tech that solves
+                real-world problems"</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 2. ABOUT ========== -->
+    <section id="about" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">01 · About Me</p>
+          <h2>Strong fundamentals, driven by curiosity.</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="prose reveal">
+            <p>My name is <strong>Jagrati Jain</strong>. I'm a first-year B.Tech Computer Science student specializing in <strong>Artificial Intelligence</strong> at Newton School of Technology, Rishihood University.</p>
+            <p>I'm actively learning programming and building a solid base in computer science. My primary language is <strong>Python</strong>, and I'm exploring AI, Machine Learning, Web Development and Software Engineering.</p>
+            <p>Hackathons give me hands-on chances to collaborate with teams, study real-world problem statements and work towards solutions under strict timelines.</p>
+            <p>As a beginner, my focus is clear: learn emerging technologies, build meaningful projects and sharpen my problem-solving with each challenge.</p>
+          </div>
+
+          <aside class="goal glass reveal">
+            <p class="eyebrow">Primary Objective</p>
+            <p>To become a skilled <span class="gradient-text">AI and software developer</span> and build reliable, scalable technology that solves real-world problems.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 3. SKILLS ========== -->
+    <section id="skills" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">02 · Technical Skills</p>
+          <h2>What I'm learning and practising.</h2>
+        </header>
+
+        <div class="grid grid-3">
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">Py</span>
+            <h3>Python</h3>
+            <p>The main language I'm learning: syntax, data structures, object-oriented basics and small scripts.</p>
+            <ul class="chips"><li>Syntax & OOP</li><li>Data Structures</li><li>CLI Scripts</li></ul>
+          </article>
+
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">AI</span>
+            <h3>AI & Machine Learning</h3>
+            <p>My specialization. I'm starting to explore core ML ideas such as data preprocessing and classification.</p>
+            <ul class="chips"><li>ML Foundations</li><li>Data Patterns</li><li>Model Logic</li></ul>
+          </article>
+
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">&lt;/&gt;</span>
+            <h3>HTML5 & CSS3</h3>
+            <p>I'm learning to build responsive web pages with semantic HTML, Flexbox and CSS Grid.</p>
+            <ul class="chips"><li>Semantic HTML</li><li>Flexbox & Grid</li><li>Responsive UI</li></ul>
+          </article>
+
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">{ }</span>
+            <h3>Problem Solving</h3>
+            <p>Practising how to break a problem into smaller parts, check edge cases and debug step by step.</p>
+            <ul class="chips"><li>Algorithmic Thinking</li><li>Debugging</li><li>Modularity</li></ul>
+          </article>
+
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">&amp;</span>
+            <h3>Teamwork & Communication</h3>
+            <p>Working with others in hackathons: sharing tasks, brainstorming and explaining ideas.</p>
+            <ul class="chips"><li>Hackathon Sprints</li><li>Coordination</li><li>Presentation</li></ul>
+          </article>
+
+          <article class="card glass spotlight reveal">
+            <span class="icon" aria-hidden="true">&gt;_</span>
+            <h3>Development Tools</h3>
+            <p>Getting comfortable with Git, GitHub and VS Code, and with writing readable code.</p>
+            <ul class="chips"><li>Git & GitHub</li><li>VS Code</li><li>Clean Code</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 4. HACKATHONS ========== -->
+    <section id="hackathons" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">03 · Hackathons & Achievements</p>
+          <h2>Learning by building under pressure.</h2>
+          <p>Four hackathons that are part of my journey so far.</p>
+        </header>
+
+        <!-- To add your role, project or result, put a <p> under the <h3>. -->
+        <ol class="timeline">
+          <li class="reveal"><div class="card glass spotlight">
+            <span class="num">01</span>
+            <h3>Smart India Hackathon (SIH)</h3>
+          </div></li>
+          <li class="reveal"><div class="card glass spotlight">
+            <span class="num">02</span>
+            <h3>CoNSTruct 2.0</h3>
+          </div></li>
+          <li class="reveal"><div class="card glass spotlight">
+            <span class="num">03</span>
+            <h3>Hackoween</h3>
+          </div></li>
+          <li class="reveal"><div class="card glass spotlight">
+            <span class="num">04</span>
+            <h3>Innovortex 4.0</h3>
+          </div></li>
+        </ol>
+
+        <div class="callout glass reveal">
+          <div>
+            <h3>Building a hackathon team?</h3>
+            <p>I bring teamwork, Python fundamentals and a willingness to learn fast.</p>
+          </div>
+          <a href="#contact" class="btn btn-primary">Let's Team Up</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 5. PROJECTS ========== -->
+    <section id="projects" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">04 · Projects</p>
+          <h2>Projects & prototypes.</h2>
+        </header>
+
+        <div class="card glass reveal">
+          <p>Projects and hackathon work will be added soon.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== 6. EDUCATION ========== -->
+    <section id="education" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">05 · Education</p>
+          <h2>Academic foundation.</h2>
+        </header>
+
+        <article class="card glass edu reveal">
+          <p class="meta">Currently enrolled <span class="tag done">1st Year</span></p>
+          <h3>Bachelor of Technology in Computer Science & Engineering</h3>
+          <p class="gradient-text strong">Specialization in Artificial Intelligence</p>
+          <p><strong>Newton School of Technology</strong>, Rishihood University · Sonipat, Haryana</p>
+          <p>An industry-oriented curriculum connecting computer science theory with modern software practice through programming labs, problem solving, AI concepts and collaborative projects.</p>
+          <ul class="chips">
+            <li>Programming Fundamentals (Python)</li>
+            <li>Introduction to AI</li>
+            <li>Data Structures & Computational Logic</li>
+            <li>Discrete Mathematics</li>
+            <li>Web Development Technologies</li>
+            <li>Collaborative Engineering</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- ========== 7. CONTACT ========== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">06 · Contact</p>
+          <h2>Let's connect.</h2>
+          <p>Open to talking about hackathons, projects, technical learning and student opportunities.</p>
+        </header>
+
+        <div class="contact-grid">
+          <!-- Add your real links in script.js (top of the file) -->
+          <div class="channels reveal">
+            <a class="card glass spotlight channel" data-contact="linkedin" href="https://www.linkedin.com/in/jagrati-jain-29789441b/" target="_blank" rel="noopener noreferrer"><strong>LinkedIn</strong><span>linkedin.com/in/jagrati-jain-29789441b</span></a>
+            <a class="card glass spotlight channel" data-contact="github" href="https://github.com/Jagratijain026" target="_blank" rel="noopener noreferrer"><strong>GitHub</strong><span>github.com/Jagratijain026</span></a>
+            <a class="card glass spotlight channel" data-contact="email" href="#contact"><strong>Email</strong><span>Address coming soon</span></a>
+          </div>
+
+          <form class="card glass form reveal" id="contactForm">
+            <label>Your name
+              <input type="text" name="name" autocomplete="name" placeholder="e.g. Alex Sharma" required>
+            </label>
+            <label>Your email
+              <input type="email" name="email" autocomplete="email" placeholder="e.g. alex@example.com" required>
+            </label>
+            <label>Subject
+              <input type="text" name="subject" placeholder="e.g. Hackathon collaboration" required>
+            </label>
+            <label>Message
+              <textarea name="message" rows="4" placeholder="Hi Jagrati, ..." required></textarea>
+            </label>
+            <button type="submit" class="btn btn-primary" id="sendBtn">Send Message</button>
+            <p class="form-note" id="formNote">This opens your email app with the message filled in.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <p>© <span id="year">2026</span> Jagrati Jain · Built with HTML, CSS & JavaScript</p>
+      <a href="#hero">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
